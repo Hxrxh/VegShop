@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>VEG SHOP</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="main-div">
+      <h2><b>VEG SHOP</b></h2>
+      <div class="form-container">
+        <form id="vegForm" onsubmit="handleFormSubmit(event)">
+          <div>
+            <label>Name:</label>
+            <input type="text" name="name" value="" />
+          </div>
+          <div>
+            <label>Price:</label>
+            <input type="number" name="price" value="" />
+          </div>
+          <div>
+            <label>Quantity:</label>
+            <input type="number" name="quantity" value="" />
+          </div>
+          <button type="submit">ADD TO SHOP</button>
+        </form>
+
+        <ul id="myUl"></ul>
+        <h2>Total: <span id="totalCount">0</span></h2>
+      </div>
+    </div>
+  </body>
+  <script src="index.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</html>
